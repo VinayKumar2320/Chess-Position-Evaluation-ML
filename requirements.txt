@@ -1,0 +1,22 @@
+# NYU Tandon School of Engineering — CS-GY 6923 Graduate Machine Learning
+# Project: Can Neural Networks Evaluate Chess Without Search?
+# Team 4: Vinay Kumar (vk2771), Shalini Gupta (sg9152), Eesha Paruchuri (ep3523)
+
+# Core Deep Learning & Scientific Computing
+torch>=2.2.0
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.12.0
+scikit-learn>=1.4.0
+joblib>=1.3.0
+
+# Chess Domain & Engine Analysis
+python-chess>=1.11.0
+
+# Visualization & Reporting
+matplotlib>=3.8.0
+pillow>=10.2.0
+reportlab>=5.0.0
+
+# Interactive Notebook Execution
+ipykernel>=6.29.0

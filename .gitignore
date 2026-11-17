@@ -1,0 +1,84 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Pytest / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Temporary files & logs
+*.log
+tmp/
+temp/
+scratch/
+
+# IDE configurations
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Submission zip archives & duplicate export folders
+*.zip
+Submission_Final/
+
+# Outdated draft reports and checkpoint backups
+ML Final Project.pdf
+ML Project proposal.pdf
+ML_Feedback_Updated_Notebooks/
+ML_Final_Project_NeurIPS.pdf
+ML_Investigation_Iteration_Academic_Report.pdf
+NOTEBOOK_11_CORRECTIONS.md
+NOTEBOOK_11_FINAL_VERIFICATION.md
+/ML_Final_Project_Report.pdf

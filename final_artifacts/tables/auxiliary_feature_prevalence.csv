@@ -1,0 +1,4 @@
+split,sample_size,white_to_move_pct,black_to_move_pct,white_k_castling_pct,white_q_castling_pct,black_k_castling_pct,black_q_castling_pct,en_passant_target_pct,en_passant_target_count
+train,1262,52.93,47.07,47.39,47.62,49.29,49.13,0.16,2
+val,271,55.35,44.65,53.87,52.77,53.14,53.14,0.37,1
+test,268,52.24,47.76,48.88,49.25,58.21,58.58,0.0,0

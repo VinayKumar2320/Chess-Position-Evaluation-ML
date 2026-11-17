@@ -1,0 +1,11 @@
+fen,phase,turn,material_balance,deep_cp,deep_norm,pred_cnn_12ch,error_cnn_12ch,pred_cnn_18ch,error_cnn_18ch,delta_error_18_minus_12,is_white_turn,total_castling_rights,has_en_passant,category
+4k3/8/8/8/8/8/4K3/5NB1 b - - 0 1,Endgame,black,6,220.0,0.22,0.2451243,0.025124297,0.03269417,0.18730584,0.16218154,0,0,0,12ch Substantially Better
+r5k1/ppp2p1p/6pB/4n2n/3bP2q/2NB1p1P/PPP3PK/R2Q1R2 w - - 0 1,Opening,white,4,-497.0,-0.497,-0.14596924,0.35103077,0.0058067366,0.5028067,0.15177596,1,0,0,12ch Substantially Better
+3k4/2r5/4Q3/3K4/8/8/8/8 b - - 0 1,Endgame,black,4,251.0,0.251,0.21796612,0.033033863,0.06754498,0.183455,0.15042114,0,0,0,12ch Substantially Better
+r4k1r/pp4pp/n1p2nB1/3pN3/7q/2B4P/PPP1QP1P/R3R1K1 b - - 0 1,Opening,black,3,739.0,0.739,0.60370636,0.13529366,0.46245423,0.2765458,0.14125213,0,0,0,12ch Substantially Better
+1Q3bk1/5p1p/6p1/2Np4/1p6/1P5P/1q2r3/3R3K b - - 0 1,Middlegame,black,-3,-1115.0,-1.0,-0.6348587,0.36514127,-0.5028752,0.4971248,0.13198352,0,0,0,12ch Substantially Better
+8/2k5/8/1K6/1PP5/8/8/8 w - - 0 1,Endgame,white,2,1659.0,1.0,0.533921,0.466079,0.77821004,0.22178996,-0.24428904,1,0,0,18ch Substantially Better
+r2qk2r/6p1/1pp1B3/3p2b1/P2Pnn1p/1NB4P/1PP2P2/R3QR1K w kq - 0 1,Opening,white,1,-14.0,-0.014,-0.26315612,0.24915612,-0.03810654,0.024106538,-0.22504959,1,2,0,18ch Substantially Better
+8/2k2pN1/p1p4p/1p4bP/3R2P1/2PB4/KP1n4/2r5 b - - 0 1,Endgame,black,-1,-243.0,-0.243,0.04271659,0.2857166,-0.13320753,0.10979247,-0.17592412,0,0,0,18ch Substantially Better
+8/8/3K4/8/5n2/5k2/8/4Q3 w - - 0 1,Endgame,white,6,632.0,0.632,0.3512759,0.28072414,0.52147716,0.110522866,-0.17020127,1,0,0,18ch Substantially Better
+1k6/ppp3q1/8/4r3/8/8/3B1PPP/R4QK1 w - - 0 1,Middlegame,white,3,958.0,0.958,0.1129472,0.8450528,0.26645398,0.691546,-0.15350676,1,0,0,18ch Substantially Better

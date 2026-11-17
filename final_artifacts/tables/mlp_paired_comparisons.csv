@@ -1,0 +1,6 @@
+model_type,comparison,n_paired_seeds,mean_mae_difference,std_mae_difference,paired_t_stat,paired_t_pvalue,wilcoxon_stat,wilcoxon_pvalue,interpretation
+MLP,B (Pieces + turn) vs. A (Pieces only),5,0.00771,0.00633,2.725,0.0527,1.0,0.125,No Significant Difference
+MLP,C (Pieces + castling) vs. A (Pieces only),5,0.00457,0.00868,1.177,0.3043,4.0,0.4375,No Significant Difference
+MLP,D (Pieces + en passant) vs. A (Pieces only),5,-0.00156,0.00564,-0.617,0.5707,7.0,1.0,No Significant Difference
+MLP,E (Pieces + turn + castling) vs. A (Pieces only),5,0.01012,0.00841,2.691,0.0546,1.0,0.125,No Significant Difference
+MLP,F (All original features) vs. A (Pieces only),5,0.00929,0.00668,3.11,0.0359,1.0,0.125,Significantly Worse

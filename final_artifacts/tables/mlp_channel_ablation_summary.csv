@@ -1,0 +1,7 @@
+model_type,config_id,config_name,num_channels,n_seeds,test_mae_mean,test_mae_std,test_mae_median,test_mae_best,test_mae_worst,test_mae_ci95_low,test_mae_ci95_high,test_rmse_mean,test_rmse_std,test_spearman_mean,test_spearman_std,avg_best_epoch,avg_train_seconds,param_count
+MLP,A,Pieces only,12,5,0.1041,0.0053,0.1036,0.0995,0.113,0.0975,0.1107,0.1833,0.0063,0.6103,0.0317,23.2,1.25,230657
+MLP,B,Pieces + turn,13,5,0.1118,0.004,0.1111,0.1074,0.1184,0.1069,0.1168,0.1951,0.0057,0.6056,0.0415,28.4,1.29,247041
+MLP,D,Pieces + en passant,13,5,0.1026,0.0022,0.1022,0.1004,0.1055,0.0999,0.1053,0.1841,0.0014,0.5968,0.0215,22.4,1.25,247041
+MLP,C,Pieces + castling,16,5,0.1087,0.0056,0.1063,0.1039,0.1179,0.1017,0.1157,0.1911,0.0064,0.5799,0.0228,28.8,1.51,296193
+MLP,E,Pieces + turn + castling,17,5,0.1142,0.0065,0.1103,0.1081,0.1222,0.1061,0.1224,0.1985,0.007,0.5938,0.0175,25.2,1.44,312577
+MLP,F,All original features,18,5,0.1134,0.0029,0.112,0.1107,0.118,0.1098,0.1171,0.1966,0.004,0.601,0.0159,30.0,1.61,328961

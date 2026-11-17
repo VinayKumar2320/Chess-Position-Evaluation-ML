@@ -1,0 +1,156 @@
+{
+  "dataset": "Lichess Chess Position Evaluations (Pilot Subset N=2,000 / Continuous N=1,801)",
+  "splits": {
+    "train": 1262,
+    "val": 271,
+    "test": 268
+  },
+  "seeds": [
+    42,
+    123,
+    2026,
+    7,
+    99
+  ],
+  "configurations": {
+    "A": {
+      "name": "Pieces only",
+      "channels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "num_channels": 12,
+      "description": "Channels 0-11: White & Black piece placement only"
+    },
+    "B": {
+      "name": "Pieces + turn",
+      "channels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "num_channels": 13,
+      "description": "Channels 0-11: Pieces + Channel 12: Active side to move"
+    },
+    "C": {
+      "name": "Pieces + castling",
+      "channels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16
+      ],
+      "num_channels": 16,
+      "description": "Channels 0-11: Pieces + Channels 13-16: Castling rights (K, Q, k, q)"
+    },
+    "D": {
+      "name": "Pieces + en passant",
+      "channels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        17
+      ],
+      "num_channels": 13,
+      "description": "Channels 0-11: Pieces + Channel 17: En-passant target square"
+    },
+    "E": {
+      "name": "Pieces + turn + castling",
+      "channels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "num_channels": 17,
+      "description": "Channels 0-11: Pieces + Channel 12: Turn + Channels 13-16: Castling"
+    },
+    "F": {
+      "name": "All original features",
+      "channels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "num_channels": 18,
+      "description": "All 18 original input channels (Full state)"
+    }
+  },
+  "cumulative_sequence": [
+    "A",
+    "B",
+    "E",
+    "F"
+  ],
+  "device": "cpu",
+  "total_execution_seconds": 98.63
+}

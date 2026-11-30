@@ -10,7 +10,6 @@
 - **Shalini Gupta** (`sg9152@nyu.edu`)  
 - **Eesha Paruchuri** (`ep3523@nyu.edu`)  
 
-**Final Academic Report:** [reports/ML_Final_Project_Report.pdf](reports/ML_Final_Project_Report.pdf)  
 
 ---
 
